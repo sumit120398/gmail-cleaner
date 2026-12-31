@@ -29,12 +29,16 @@ pip install -r requirements.txt
 ```
 
 ### Add your own Google credentials
-Download `credentials.json` from Google Cloud Console and place it in the project root.
+1. Enable the Gmail API in your Google Cloud project.
+2. Create an OAuth client for a desktop app and download its JSON file.
+3. Rename the file to `credentials.json` and place it next to `app.py`.
 
 ### Run app
 ```bash
 streamlit run app.py
 ```
+
+On the first run, follow the browser prompts to authorize Gmail access. The app saves `token.pkl` in the working directory for future sessions.
 
 ## Security
 `credentials.json` and `token.pkl` are excluded from Git for security.
