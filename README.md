@@ -19,7 +19,7 @@ A Python + Streamlit app to clean your Gmail inbox by selecting unwanted senders
 
 ### Clone repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/gmail-cleaner.git
+git clone https://github.com/sumit120398/gmail-cleaner.git
 cd gmail-cleaner
 ```
 
